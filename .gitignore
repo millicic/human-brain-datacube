@@ -1,0 +1,26 @@
+# data / generated files
+*.nc
+*.nii
+*.nii.gz
+*.png
+*.jpg
+*.jpeg
+*.log
+data/
+logs/
+demo/
+queries/
+import.log
+
+# frontend generated
+node_modules/
+dist/
+build/
+
+# python
+__pycache__/
+*.pyc
+
+# system
+.DS_Store
+.env
