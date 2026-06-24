@@ -118,8 +118,12 @@ npm run dev -- --host 0.0.0.0 --port 5173
 ```
 
 Open in browser:
+
+http://localhost:5173
+
+or
+
 http://<server-ip>:5173
-For local use: `http://localhost:5173`
 
 ---
 
@@ -147,6 +151,14 @@ sudo systemctl restart rasdaman.service
 ```
 
 ---
+## Datasets
+
+The project uses two publicly available datasets:
+
+- Structural MRI volume
+- CerebrA anatomical brain atlas
+
+The CerebrA atlas provides anatomical labels for brain structures and is aligned with the MRI volume for voxel-wise lookup and region-level analysis.
 
 ## Analytical Query
 
@@ -229,6 +241,10 @@ queries/
 
 braincube_ts_viewer/dist/
 ---
+
+## License
+
+This repository is provided for academic and research purposes.
 
 ## Author
 
